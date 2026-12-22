@@ -1,0 +1,11 @@
+
+{
+  "name": "NEURO AI",
+  "short_name": "NEURO AI",
+  "description": "Inteligência artificial, pesquisa e conhecimento.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
+  "orientation": "portrait"
+}
