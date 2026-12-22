@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <title>NEURO AI</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body class="chat-page">
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">N</div>
+        <span>NEURO<span class="accent"> AI</span></span>
+      </div>
+
+      <button class="new-chat-btn" id="newChatBtn">＋ Nova conversa</button>
+
+      <div class="side-label">HISTÓRICO</div>
+      <div id="conversationList" class="conversation-list"></div>
+
+      <div class="sidebar-bottom">
+        <div id="userName" class="user-name">Utilizador</div>
+        <button id="logoutBtn" class="logout-btn">Terminar sessão</button>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn">☰</button>
+        <div class="top-title">NEURO <span class="accent">AI</span></div>
+        <div class="online-indicator"><span></span> Sistema online</div>
+      </header>
+
+      <section id="welcome" class="welcome">
+        <div class="brain-orb">
+          <div class="orb-core">N</div>
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+        </div>
+        <div class="eyebrow">INTELIGÊNCIA EM EVOLUÇÃO</div>
+        <h1>O que vamos <span class="gradient-text">descobrir?</span></h1>
+        <p class="muted">Faz uma pergunta, pesquisa um tema ou analisa uma página.</p>
+
+        <div class="suggestions">
+          <button data-prompt="Explica-me como funciona uma rede neural.">Como funcionam as redes neurais?</button>
+          <button data-prompt="Ajuda-me a aprender programação desde o início.">Aprender programação</button>
+          <button data-prompt="Explica-me um tema científico interessante.">Explorar ciência</button>
+        </div>
+      </section>
+
+      <section id="messages" class="messages"></section>
+
+      <div class="composer-area">
+        <div id="toolPanel" class="tool-panel hidden">
+          <div class="tool-heading">Ferramentas NEURO</div>
+          <div class="tool-row">
+            <input id="searchInput" placeholder="O que queres pesquisar na Internet?">
+            <button id="searchBtn" class="secondary-btn">Pesquisar</button>
+          </div>
+          <div class="tool-row">
+            <input id="urlInput" type="url" placeholder="https://exemplo.com">
+            <button id="analyzeBtn" class="secondary-btn">Analisar página</button>
+          </div>
+          <div id="toolResults"></div>
+        </div>
+
+        <div class="composer">
+          <textarea id="messageInput" rows="1" placeholder="Pergunta alguma coisa ao NEURO AI..."></textarea>
+          <div class="composer-bottom">
+            <button id="toolsBtn" class="tool-toggle">＋ Ferramentas</button>
+            <button id="sendBtn" class="send-btn">Enviar ↑</button>
+          </div>
+        </div>
+        <p class="disclaimer">O NEURO AI pode cometer erros. Confirma informações importantes.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="/scripts/chat.js"></script>
+</body>
+</html>
