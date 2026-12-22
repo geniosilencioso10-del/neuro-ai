@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <title>NEURO AI — Inteligência em evolução</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <span>NEURO<span class="accent"> AI</span></span>
+    </div>
+
+    <section class="auth-card">
+      <div class="eyebrow">INTELIGÊNCIA ARTIFICIAL</div>
+      <h1>Uma nova forma de <span class="gradient-text">pensar.</span></h1>
+      <p class="muted">Pesquisa, conhecimento e inteligência num só lugar.</p>
+
+      <div class="auth-tabs">
+        <button class="tab active" id="loginTab">Entrar</button>
+        <button class="tab" id="registerTab">Criar conta</button>
+      </div>
+
+      <form id="authForm">
+        <div id="nameField" class="hidden">
+          <label for="name">Nome</label>
+          <input id="name" type="text" placeholder="O teu nome">
+        </div>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="teu@email.com">
+
+        <label for="password">Palavra-passe</label>
+        <input id="password" type="password" required minlength="8" placeholder="Mínimo de 8 caracteres">
+
+        <button class="primary-btn" id="submitBtn" type="submit">Entrar no NEURO AI</button>
+        <p id="authMessage" class="form-message"></p>
+      </form>
+    </section>
+
+    <p class="footer-note">NEURO AI · Conhecimento em construção</p>
+  </main>
+
+  <script src="/scripts/auth.js"></script>
+</body>
+</html>
